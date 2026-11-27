@@ -53,7 +53,3 @@ cd Proyecto-Belmonte-Integrado
 4. Verifica que la URL base de conexión apunte a la dirección de tu servidor Backend y ejecuta la app en un emulador o dispositivo físico.
 
 ---
-
-## 👤 Autor
-
-* **Dennis Anthony Ponce Cornejo** – [@Ponce9310](https://github.com/Ponce9310)
